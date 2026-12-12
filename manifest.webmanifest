@@ -1,0 +1,18 @@
+{
+  "id": "/garaz-g4",
+  "name": "Garaż G4",
+  "short_name": "Garaż G4",
+  "description": "Garaż, GPS i Bluetooth dla hulajnogi Kukirin G4 (2025 i 2026). Aplikacja nieoficjalna.",
+  "lang": "pl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1210",
+  "theme_color": "#0d1210",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
